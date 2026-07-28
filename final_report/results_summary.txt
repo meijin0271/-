@@ -1,0 +1,17 @@
+Results summary
+===============
+
+States: normal, door_open, window_open, person_present
+Prior entropy H(M): 1.6815 bits
+
+Case 1: reliability = 0.25
+I(M;Y) = 0.0000 bits
+Interpretation: the observation is almost uninformative.
+
+Case 2: reliability = 0.90
+I(M;Y) = 1.1321 bits
+Interpretation: the observation strongly reduces uncertainty.
+
+Case 3: reliability = 0.90, privacy masking rate = 1.00
+I(M;C) = 0.0000 bits
+Interpretation: the published signal is independent of the message-like state.
